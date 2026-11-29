@@ -1,0 +1,23 @@
+class Solution {
+public:
+    bool canPlaceFlowers(vector<int>& fd, int n) {
+        for(int i=0;i<fd.size();i++){
+            if(n==0){
+                return true;
+            }
+            bool lemp=(i==0||fd[i-1]==0);//startig else left
+            bool remp=(i==fd.size()-1||fd[i+1]==0);
+            if(fd[i]==0 && lemp && remp){
+                fd[i]=1;
+                n--;
+                if(n==0){
+                    break;
+                }
+            }
+        }
+        if(n==0){
+            return true;
+        }
+        return false;
+    }
+};
