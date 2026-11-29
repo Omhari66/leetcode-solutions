@@ -1,6 +1,6 @@
 # My LeetCode Progress
 
-> **48** solved — 17 Easy · 23 Medium · 8 Hard
+> **49** solved — 18 Easy · 23 Medium · 8 Hard
 
 | # | Problem | Difficulty | Folder |
 |---|---------|------------|--------|
@@ -52,3 +52,4 @@
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 🟢 Easy | [`Uncategorized/1768-merge-strings-alternately`](./Uncategorized/1768-merge-strings-alternately) |
 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 Medium | [`Two Pointers/2645-minimum-additions-to-make-valid-string`](./Two%20Pointers/2645-minimum-additions-to-make-valid-string) |
 | 3334 | [Find the Maximum Factor Score of Array](https://leetcode.com/problems/find-the-maximum-factor-score-of-array/) | 🟡 Medium | [`Math/3334-find-the-maximum-factor-score-of-array`](./Math/3334-find-the-maximum-factor-score-of-array) |
+| 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 Easy | [`Uncategorized/0605-can-place-flowers`](./Uncategorized/0605-can-place-flowers) |
