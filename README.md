@@ -1,6 +1,6 @@
 # My LeetCode Progress
 
-> **47** solved — 17 Easy · 22 Medium · 8 Hard
+> **48** solved — 17 Easy · 23 Medium · 8 Hard
 
 | # | Problem | Difficulty | Folder |
 |---|---------|------------|--------|
@@ -51,3 +51,4 @@
 | 1267 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | 🟡 Medium | [`Uncategorized/1267-count-servers-that-communicate`](./Uncategorized/1267-count-servers-that-communicate) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 🟢 Easy | [`Uncategorized/1768-merge-strings-alternately`](./Uncategorized/1768-merge-strings-alternately) |
 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 Medium | [`Two Pointers/2645-minimum-additions-to-make-valid-string`](./Two%20Pointers/2645-minimum-additions-to-make-valid-string) |
+| 3334 | [Find the Maximum Factor Score of Array](https://leetcode.com/problems/find-the-maximum-factor-score-of-array/) | 🟡 Medium | [`Math/3334-find-the-maximum-factor-score-of-array`](./Math/3334-find-the-maximum-factor-score-of-array) |
