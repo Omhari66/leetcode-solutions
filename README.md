@@ -1,6 +1,6 @@
 # My LeetCode Progress
 
-> **50** solved — 19 Easy · 23 Medium · 8 Hard
+> **51** solved — 19 Easy · 24 Medium · 8 Hard
 
 | # | Problem | Difficulty | Folder |
 |---|---------|------------|--------|
@@ -54,3 +54,4 @@
 | 3334 | [Find the Maximum Factor Score of Array](https://leetcode.com/problems/find-the-maximum-factor-score-of-array/) | 🟡 Medium | [`Math/3334-find-the-maximum-factor-score-of-array`](./Math/3334-find-the-maximum-factor-score-of-array) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 Easy | [`Uncategorized/0605-can-place-flowers`](./Uncategorized/0605-can-place-flowers) |
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | 🟢 Easy | [`Math/0263-ugly-number`](./Math/0263-ugly-number) |
+| 264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 Medium | [`DP/0264-ugly-number-ii`](./DP/0264-ugly-number-ii) |
