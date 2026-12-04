@@ -1,6 +1,6 @@
 # My LeetCode Progress
 
-> **51** solved — 19 Easy · 24 Medium · 8 Hard
+> **52** solved — 19 Easy · 25 Medium · 8 Hard
 
 | # | Problem | Difficulty | Folder |
 |---|---------|------------|--------|
@@ -55,3 +55,4 @@
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 Easy | [`Uncategorized/0605-can-place-flowers`](./Uncategorized/0605-can-place-flowers) |
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | 🟢 Easy | [`Math/0263-ugly-number`](./Math/0263-ugly-number) |
 | 264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 Medium | [`DP/0264-ugly-number-ii`](./DP/0264-ugly-number-ii) |
+| 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | 🟡 Medium | [`Sliding Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length`](./Sliding%20Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
