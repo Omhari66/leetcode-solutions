@@ -1,6 +1,6 @@
 # My LeetCode Progress
 
-> **52** solved — 19 Easy · 25 Medium · 8 Hard
+> **53** solved — 19 Easy · 25 Medium · 9 Hard
 
 | # | Problem | Difficulty | Folder |
 |---|---------|------------|--------|
@@ -56,3 +56,4 @@
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | 🟢 Easy | [`Math/0263-ugly-number`](./Math/0263-ugly-number) |
 | 264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 Medium | [`DP/0264-ugly-number-ii`](./DP/0264-ugly-number-ii) |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | 🟡 Medium | [`Sliding Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length`](./Sliding%20Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | 🔴 Hard | [`Uncategorized/0239-sliding-window-maximum`](./Uncategorized/0239-sliding-window-maximum) |
