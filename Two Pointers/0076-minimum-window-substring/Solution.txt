@@ -1,0 +1,44 @@
+class Solution {
+public:
+    string minWindow(string s, string t) {
+      if(s.empty()||t.empty()||s.size()<t.size()){
+        return "";
+      }
+        vector<int>need(128,0);
+        vector<int>window(128,0);
+        int req=0;// count the char we need
+        for(char c:t){
+            if(need[c]==0){
+                req++;
+            }
+            need[c]++;
+        }
+        int formed=0;// char that matched
+        int left=0;
+        int bestLen=INT_MAX;
+        int bestStart=0;
+
+        for(int right=0;right<s.size();right++){
+            char r=s[right];
+            window[r]++;
+            if(need[r]>0&& window[r]==need[r]){
+                formed++;
+            }
+            while(left<=right && formed==req){
+                int curLen=right-left+1;
+                if(curLen<bestLen){
+                    bestLen=curLen;
+                    bestStart=left;
+                }
+                char l=s[left];
+                window[l]--;
+
+                if(need[l]>0 && window[l]<need[l]){
+                    formed--;
+                }
+                left++;
+            }
+        }
+    return (bestLen==INT_MAX)?"":s.substr(bestStart,bestLen);
+    }
+};
