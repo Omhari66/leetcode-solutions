@@ -1,6 +1,6 @@
 # My LeetCode Progress
 
-> **55** solved — 20 Easy · 25 Medium · 10 Hard
+> **56** solved — 20 Easy · 26 Medium · 10 Hard
 
 | # | Problem | Difficulty | Folder |
 |---|---------|------------|--------|
@@ -59,3 +59,4 @@
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | 🔴 Hard | [`Uncategorized/0239-sliding-window-maximum`](./Uncategorized/0239-sliding-window-maximum) |
 | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | 🔴 Hard | [`Two Pointers/0076-minimum-window-substring`](./Two%20Pointers/0076-minimum-window-substring) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | 🟢 Easy | [`Uncategorized/0977-squares-of-a-sorted-array`](./Uncategorized/0977-squares-of-a-sorted-array) |
+| 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | 🟡 Medium | [`Sliding Window/0438-find-all-anagrams-in-a-string`](./Sliding%20Window/0438-find-all-anagrams-in-a-string) |
