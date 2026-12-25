@@ -1,6 +1,6 @@
 # My LeetCode Progress
 
-> **54** solved — 19 Easy · 25 Medium · 10 Hard
+> **55** solved — 20 Easy · 25 Medium · 10 Hard
 
 | # | Problem | Difficulty | Folder |
 |---|---------|------------|--------|
@@ -58,3 +58,4 @@
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | 🟡 Medium | [`Sliding Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length`](./Sliding%20Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | 🔴 Hard | [`Uncategorized/0239-sliding-window-maximum`](./Uncategorized/0239-sliding-window-maximum) |
 | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | 🔴 Hard | [`Two Pointers/0076-minimum-window-substring`](./Two%20Pointers/0076-minimum-window-substring) |
+| 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | 🟢 Easy | [`Uncategorized/0977-squares-of-a-sorted-array`](./Uncategorized/0977-squares-of-a-sorted-array) |
