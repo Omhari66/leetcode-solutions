@@ -1,0 +1,38 @@
+class Solution {
+public:
+    bool checkFreq(int a[],int b[]){
+        for(int i=0;i<26;i++){
+            if(a[i]!=b[i]){
+                return false;
+
+            }
+        }
+        return true;
+    }
+    vector<int> findAnagrams(string s, string p) {
+
+        int k=p.size();
+        int n=s.size();
+        if(k>n)return {};
+        vector<int>ans;
+        int pFreq[26]={0};
+        for(char x:p){
+            pFreq[x-'a']++;
+        }
+        int wFreq[26]={0};
+        for(int i=0;i<k;i++){
+            wFreq[s[i]-'a']++;
+        }
+        if(checkFreq(wFreq,pFreq)){
+            ans.push_back(0);
+        }
+        for(int i=k;i<s.size();i++){
+            wFreq[s[i]-'a']++;
+            wFreq[s[i-k]-'a']--;
+            if(checkFreq(wFreq,pFreq)){
+                ans.push_back(i-k+1);
+            }
+        }
+        return ans;
+    }
+};
