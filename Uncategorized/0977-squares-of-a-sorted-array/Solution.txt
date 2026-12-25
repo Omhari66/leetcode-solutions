@@ -1,0 +1,25 @@
+class Solution {
+public:
+    vector<int> sortedSquares(vector<int>& nums) {
+       int st=0;
+       int end=nums.size()-1;
+       int n=nums.size();
+       vector<int>ans(n);
+       int pos=n-1;
+
+       while(st<=end){
+        int l=nums[st]*nums[st];
+        int r=nums[end]*nums[end];
+
+        if(l>r){
+            ans[pos]=l;
+            st++;
+        }else{
+            ans[pos]=r;
+            end--;
+        }
+        pos--;
+       }
+       return ans;
+    }
+};
