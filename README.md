@@ -1,6 +1,6 @@
 # My LeetCode Progress
 
-> **57** solved — 20 Easy · 27 Medium · 10 Hard
+> **58** solved — 21 Easy · 27 Medium · 10 Hard
 
 | # | Problem | Difficulty | Folder |
 |---|---------|------------|--------|
@@ -61,3 +61,4 @@
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | 🟢 Easy | [`Uncategorized/0977-squares-of-a-sorted-array`](./Uncategorized/0977-squares-of-a-sorted-array) |
 | 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | 🟡 Medium | [`Sliding Window/0438-find-all-anagrams-in-a-string`](./Sliding%20Window/0438-find-all-anagrams-in-a-string) |
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | 🟡 Medium | [`Uncategorized/0443-string-compression`](./Uncategorized/0443-string-compression) |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | [`Uncategorized/0283-move-zeroes`](./Uncategorized/0283-move-zeroes) |
